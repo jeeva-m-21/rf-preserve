@@ -1,0 +1,16 @@
+# Python & environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Data, outputs, checkpoints, and manuscript files
+data/
+results/
+paper/
+GEMINI.md
+SYSTEM_FLOW_AND_ALGORITHMS.md
+*.pt
+*.pth
+*.pdf
+*.png
