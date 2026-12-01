@@ -7,6 +7,7 @@ __pycache__/
 # Data, outputs, checkpoints, and manuscript files
 data/
 results/
+archive_v1_results/
 paper/
 GEMINI.md
 SYSTEM_FLOW_AND_ALGORITHMS.md
